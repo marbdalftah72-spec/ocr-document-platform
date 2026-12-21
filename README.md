@@ -88,3 +88,14 @@ Ammar Abdel Fattah (عمار عبد الفتاح) — AI Engineer
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+
+---
+
+## 🖼️ Project Snapshot
+
+![OCR Document Platform cover](https://capsule-render.vercel.app/api?type=waving&color=0:355c7d,50:6c5b7b,100:c06c84&height=160&section=header&text=OCR%20Document%20Platform&fontSize=38&fontColor=ffffff&animation=fadeIn)
+
+![OCR Document Platform repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=ocr-document-platform&theme=tokyonight&hide_border=true)
+
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
