@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "ocr-document-platform"
+version = "1.0.0"
+description = "OCR document platform: pipeline, layout, search, export, persistence (Python stdlib only)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{ name = "Ammar Abdel Fattah (عمار عبد الفتاح)" }]
+dependencies = []
+[project.scripts]
+ocr-platform = "ocr_platform.cli:main"
+[tool.setuptools]
+packages = ["ocr_platform"]
