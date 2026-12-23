@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">OCR Document Platform architecture</title>
+  <desc id="desc">Importers and preprocessing feed an engine-agnostic recognition pipeline, then layout, language, confidence and post-processing feed search, SQLite persistence, export and reporting.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f2a43"/>
+      <stop offset="1" stop-color="#1e3a5f"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#2dd4bf"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="520" rx="28" fill="url(#bg)"/>
+  <text x="60" y="66" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="700" fill="#ffffff">OCR Document Platform — Architecture</text>
+  <text x="60" y="100" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#bae6fd">Python standard library only · engine-agnostic layers · CLI and in-process facade</text>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <g>
+      <rect x="60" y="150" width="210" height="110" rx="18" fill="#ffffff"/>
+      <text x="165" y="192" font-size="22" font-weight="700" fill="#0f2a43">Import</text>
+      <text x="165" y="222" font-size="16" fill="#475569">Text · PGM · PPM</text>
+      <text x="165" y="246" font-size="16" fill="#475569">Magic-byte detection</text>
+    </g>
+    <g>
+      <rect x="330" y="150" width="210" height="110" rx="18" fill="#e0f2fe"/>
+      <text x="435" y="192" font-size="22" font-weight="700" fill="#0f2a43">Preprocess</text>
+      <text x="435" y="222" font-size="16" fill="#475569">Grayscale · Otsu</text>
+      <text x="435" y="246" font-size="16" fill="#475569">Contrast · Median filter</text>
+    </g>
+    <g>
+      <rect x="600" y="150" width="240" height="110" rx="18" fill="#ccfbf1"/>
+      <text x="720" y="192" font-size="22" font-weight="700" fill="#0f2a43">Recognise</text>
+      <text x="720" y="222" font-size="16" fill="#475569">plain · mock · template</text>
+      <text x="720" y="246" font-size="16" fill="#475569">BaseEngine plug-in point</text>
+    </g>
+    <g>
+      <rect x="900" y="150" width="240" height="110" rx="18" fill="#fef3c7"/>
+      <text x="1020" y="192" font-size="22" font-weight="700" fill="#0f2a43">Understand</text>
+      <text x="1020" y="222" font-size="16" fill="#475569">Layout · Language</text>
+      <text x="1020" y="246" font-size="16" fill="#475569">Confidence · Post-process</text>
+    </g>
+    <g>
+      <rect x="60" y="340" width="255" height="110" rx="18" fill="#ffffff"/>
+      <text x="187" y="382" font-size="22" font-weight="700" fill="#0f2a43">Search</text>
+      <text x="187" y="412" font-size="16" fill="#475569">Inverted index · TF-IDF</text>
+      <text x="187" y="436" font-size="16" fill="#475569">Phrase search · Snippets</text>
+    </g>
+    <g>
+      <rect x="375" y="340" width="255" height="110" rx="18" fill="#e0f2fe"/>
+      <text x="502" y="382" font-size="22" font-weight="700" fill="#0f2a43">Persist</text>
+      <text x="502" y="412" font-size="16" fill="#475569">SQLite repository</text>
+      <text x="502" y="436" font-size="16" fill="#475569">Documents · Jobs · Stats</text>
+    </g>
+    <g>
+      <rect x="690" y="340" width="255" height="110" rx="18" fill="#ccfbf1"/>
+      <text x="817" y="382" font-size="22" font-weight="700" fill="#0f2a43">Export</text>
+      <text x="817" y="412" font-size="16" fill="#475569">TXT · Markdown · HTML</text>
+      <text x="817" y="436" font-size="16" fill="#475569">JSON · CSV · XML</text>
+    </g>
+    <g>
+      <rect x="1005" y="340" width="135" height="110" rx="18" fill="#fef3c7"/>
+      <text x="1072" y="382" font-size="22" font-weight="700" fill="#0f2a43">Report</text>
+      <text x="1072" y="412" font-size="16" fill="#475569">Quality</text>
+      <text x="1072" y="436" font-size="16" fill="#475569">A–F grades</text>
+    </g>
+  </g>
+  <g stroke="#2dd4bf" stroke-width="4" fill="none">
+    <path d="M270 205h52" marker-end="url(#arrow)"/>
+    <path d="M540 205h52" marker-end="url(#arrow)"/>
+    <path d="M840 205h52" marker-end="url(#arrow)"/>
+    <path d="M1020 260v42H187v30" marker-end="url(#arrow)"/>
+    <path d="M502 302v30" marker-end="url(#arrow)"/>
+    <path d="M817 302v30" marker-end="url(#arrow)"/>
+  </g>
+</svg>

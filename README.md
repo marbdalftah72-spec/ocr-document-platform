@@ -1,5 +1,16 @@
 # OCR Document Platform
 
+<p align="center">
+  <img src="assets/logo.svg" alt="OCR Document Platform logo" width="180">
+</p>
+
+<p align="center">
+  <img alt="Python standard library only" src="https://img.shields.io/badge/Python-stdlib%20only-355c7d">
+  <img alt="Storage SQLite" src="https://img.shields.io/badge/Storage-SQLite-0f766e">
+  <img alt="Export formats 6" src="https://img.shields.io/badge/Export-6%20formats-6c5b7b">
+  <img alt="License MIT" src="https://img.shields.io/badge/License-MIT-c06c84">
+</p>
+
 A runnable **Python standard-library-only** OCR document platform:
 ingest documents, run them through a recognition pipeline, analyse layout,
 detect language, score confidence, post-process text, index it for full-text
@@ -99,3 +110,17 @@ MIT — see [LICENSE](LICENSE).
 ![OCR Document Platform repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=ocr-document-platform&theme=tokyonight&hide_border=true)
 
 [🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+
+---
+
+## Visual overview
+
+![OCR Document Platform architecture](assets/architecture.svg)
+
+![OCR recognition pipeline](assets/pipeline.svg)
+
+The diagrams above summarise the layers already described in this README:
+import and preprocessing feed an engine-agnostic recognition stage, layout,
+language, confidence and post-processing shape the result, and search, SQLite
+persistence, six export formats and quality reporting complete the platform.
+The project logo lives at [`assets/logo.svg`](assets/logo.svg).

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">OCR recognition pipeline</title>
+  <desc id="desc">Recognise, detect language, post-process, filter by confidence, then validate.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#355c7d"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="#f8fafc"/>
+  <text x="60" y="66" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#0f2a43">Recognition Pipeline</text>
+  <text x="60" y="100" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#475569">Every stage is a separate, testable module — swap the engine, keep the platform.</text>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <circle cx="150" cy="200" r="62" fill="#0f2a43"/>
+    <text x="150" y="192" font-size="20" font-weight="700" fill="#ffffff">Recognise</text>
+    <text x="150" y="218" font-size="14" fill="#bae6fd">words + boxes</text>
+    <circle cx="370" cy="200" r="62" fill="#355c7d"/>
+    <text x="370" y="192" font-size="20" font-weight="700" fill="#ffffff">Language</text>
+    <text x="370" y="218" font-size="14" fill="#e0f2fe">script + stopwords</text>
+    <circle cx="590" cy="200" r="62" fill="#0f766e"/>
+    <text x="590" y="192" font-size="20" font-weight="700" fill="#ffffff">Post-process</text>
+    <text x="590" y="218" font-size="14" fill="#ccfbf1">fixes + entities</text>
+    <circle cx="810" cy="200" r="62" fill="#6c5b7b"/>
+    <text x="810" y="192" font-size="20" font-weight="700" fill="#ffffff">Confidence</text>
+    <text x="810" y="218" font-size="14" fill="#ede9fe">filter + grades</text>
+    <circle cx="1030" cy="200" r="62" fill="#c06c84"/>
+    <text x="1030" y="192" font-size="20" font-weight="700" fill="#ffffff">Validate</text>
+    <text x="1030" y="218" font-size="14" fill="#fce7f3">structured report</text>
+  </g>
+  <g stroke="#355c7d" stroke-width="4" fill="none">
+    <path d="M220 200h82" marker-end="url(#arrow)"/>
+    <path d="M440 200h82" marker-end="url(#arrow)"/>
+    <path d="M660 200h82" marker-end="url(#arrow)"/>
+    <path d="M880 200h82" marker-end="url(#arrow)"/>
+  </g>
+  <text x="600" y="322" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#64748b">Document → Page → Block → Line → Word, with bounding boxes at every level</text>
+</svg>
